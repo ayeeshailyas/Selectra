@@ -222,25 +222,15 @@ function showResultBox(rect, initialText) {
   textEl.className = "stx-result-text";
   textEl.textContent = initialText;
 
-  const readBtn = document.createElement("button");
-  readBtn.className = "stx-btn stx-result-read";
-  readBtn.title = "Read translated text aloud";
-  readBtn.textContent = "🔊";
-  readBtn.style.display = "none";
-  readBtn.onclick = () => handleReadAloud(textEl.dataset.translated || "", readBtn, settings.targetLang);
-
   resultBox.appendChild(textEl);
-  resultBox.appendChild(readBtn);
   document.body.appendChild(resultBox);
 }
 
 function updateResultBox(displayText, translatedText) {
   if (!resultBox) return;
   const textEl = resultBox.querySelector(".stx-result-text");
-  const readBtn = resultBox.querySelector(".stx-result-read");
   textEl.textContent = displayText;
   if (translatedText) {
     textEl.dataset.translated = translatedText;
-    readBtn.style.display = "inline-block";
   }
 }
