@@ -7,8 +7,8 @@ body::before { content: ""; position: fixed; inset: 0; pointer-events: none; opa
 .site-header, main, footer { width: min(1160px, calc(100% - 64px)); margin-inline: auto; position: relative; }
 .site-header { height: 88px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
 .brand { display: flex; align-items: center; gap: 12px; color: var(--ink); font-size: 14px; font-weight: 800; letter-spacing: -.02em; text-decoration: none; }
-.brand-mark { display: grid; place-items: center; width: 34px; height: 34px; border: 1.5px solid var(--ink); border-radius: 50%; font: 600 10px "DM Mono", monospace; transform: rotate(-10deg); }
-.brand-mark span { color: var(--coral); }.text-link { color: var(--ink); font: 11px "DM Mono", monospace; text-decoration: none; text-transform: uppercase; letter-spacing: .04em; }.text-link:hover { color: var(--coral); }
+.brand-mark { display: grid; place-items: center; width: 34px; height: 34px; border: 1.5px solid var(--ink); border-radius: 50%; color: var(--coral); font: 600 16px "Playfair Display", serif; font-style: italic; transform: rotate(-10deg); }
+.text-link { color: var(--ink); font: 11px "DM Mono", monospace; text-decoration: none; text-transform: uppercase; letter-spacing: .04em; }.text-link:hover { color: var(--coral); }
 .hero { min-height: 610px; display: grid; grid-template-columns: 1fr .9fr; align-items: center; gap: 70px; padding: 80px 0 90px; }
 .eyebrow { margin: 0 0 22px; color: var(--coral); font: 500 11px "DM Mono", monospace; letter-spacing: .1em; text-transform: uppercase; }.eyebrow-dot { display: inline-block; width: 7px; height: 7px; margin-right: 8px; border-radius: 50%; background: var(--coral); }
 h1, h2, p { margin-top: 0; } h1 { margin-bottom: 25px; font-size: clamp(48px, 6vw, 82px); line-height: .98; letter-spacing: -.065em; } h1 em { color: var(--coral); font-family: "Playfair Display", serif; font-weight: 600; letter-spacing: -.07em; }
