@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Select & Translate</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="stx-popup">
+    <h1>Select &amp; Translate</h1>
+
+    <div class="stx-row stx-toggle-row">
+      <label class="stx-switch">
+        <input type="checkbox" id="enabledToggle" />
+        <span class="stx-slider"></span>
+      </label>
+      <span id="enabledLabel">Disabled</span>
+    </div>
+
+    <div class="stx-field">
+      <label for="targetLang">Translate selected text to</label>
+      <select id="targetLang"></select>
+    </div>
+
+    <div class="stx-field">
+      <label for="ttsEngine">Read-aloud voice</label>
+      <select id="ttsEngine">
+        <option value="browser">Browser built-in (free, unlimited)</option>
+        <option value="elevenlabs">ElevenLabs (needs paid API plan)</option>
+      </select>
+    </div>
+
+    <div id="elevenLabsFields">
+      <div class="stx-field">
+        <label for="apiKey">ElevenLabs API key</label>
+        <input type="password" id="apiKey" placeholder="sk_..." autocomplete="off" />
+      </div>
+
+      <div class="stx-field">
+        <label for="voiceId">ElevenLabs voice ID <span class="stx-optional">(optional)</span></label>
+        <input type="text" id="voiceId" placeholder="Default: Rachel" autocomplete="off" />
+        <p class="stx-field-hint">
+          Free ElevenLabs plans can't use Voice Library voices via the API — this requires a paid plan.
+        </p>
+      </div>
+    </div>
+
+    <button id="saveBtn" class="stx-save">Save settings</button>
+    <div id="status" class="stx-status"></div>
+
+    <p class="stx-hint">Once enabled, select any text on a page to translate it or hear it read aloud.</p>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
