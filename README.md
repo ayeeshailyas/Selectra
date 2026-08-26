@@ -1,5 +1,5 @@
-# SELECTRA **Select - Translate - Listen**
-
+# SELECTRA
+"Select - Translate - Listen"
 A Chrome/Edge extension that lets you select any text on a page to translate it into a
 language you pick, and hear either the original or translated text read
 aloud.
